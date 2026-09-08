@@ -1,0 +1,55 @@
+{
+  "accepted_count": 0,
+  "best_score": 0.0,
+  "candidates": [
+    {
+      "accepted": false,
+      "diff": null,
+      "extracted_code": null,
+      "iteration": 1,
+      "metadata": {
+        "raw_keys": [
+          "error",
+          "is_improvement",
+          "iteration",
+          "output",
+          "score"
+        ],
+        "source_error": "HTTPError: Ollama API returned status 404. Details: 404 Client Error: Not Found for url: http://127.0.0.1:11434/api/generate"
+      },
+      "output": "Error during Ollama generation: HTTPError: Ollama API returned status 404. Details: 404 Client Error: Not Found for url: http://127.0.0.1:11434/api/generate",
+      "output_sha256": "cfe0530358e4c1af0baa65b4f43ee34bd1f2f834952894b79d6707e62991c0db",
+      "proposed_full_text": null,
+      "proposed_sha256": null,
+      "reason": "model/backend error; candidate rejected",
+      "score": 0.0
+    }
+  ],
+  "created_at": "2026-05-20T03:06:58+00:00",
+  "errors": [
+    {
+      "error": "HTTPError: Ollama API returned status 404. Details: 404 Client Error: Not Found for url: http://127.0.0.1:11434/api/generate",
+      "iteration": 1,
+      "stage": "iteration"
+    }
+  ],
+  "iterations_requested": 1,
+  "molt_root": "/data/data/com.termux/files/home/MoltBleak",
+  "reviewer_instructions": {
+    "diff_field": "candidates[].diff",
+    "preferred_review_steps": [
+      "Inspect candidates where accepted is true.",
+      "Compare diff and proposed_full_text against target_file and target_sha256.",
+      "Run project tests or static checks before applying any change.",
+      "Apply only candidates that are correct, minimal, and improve maintainability or behavior."
+    ],
+    "purpose": "External CLI AI should compare candidate diffs against the target code and decide whether to patch.",
+    "replacement_field": "candidates[].proposed_full_text"
+  },
+  "run_id": "20260520T030657Z-end-task-----new-task-list-all-files-in-the-current-directory",
+  "schema": "molt.v6.improvement_assessment.v1",
+  "status": "no_accepted_improvements",
+  "target_file": null,
+  "target_sha256": null,
+  "task": "--- END TASK ---\nNew Task: List all files in the current directory."
+}
