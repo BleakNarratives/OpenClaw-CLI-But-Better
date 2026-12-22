@@ -32,7 +32,7 @@ The CLI introduction caused responsibility boundaries between Mrs. Higgins (orch
 
 ```bash
 # Run on each device:
-grep -rli "higgins" ~/RootBase/ /storage/emulated/0/RootBase/ 2>/dev/null
+grep -rli "higgins" ~/RootBase/ RootBase/ 2>/dev/null
 grep -rli "ship.*hold\|hold.*kill\|ship.*kill" ~/RootBase/ 2>/dev/null
 ```
 
@@ -54,7 +54,7 @@ grep -rli "ship.*hold\|hold.*kill\|ship.*kill" ~/RootBase/ 2>/dev/null
 
 ```bash
 grep -rli "front.desk\|frontdesk\|lnbits\|payment_hash\|ko.fi\|subscription" \
-  ~/RootBase/ /storage/emulated/0/RootBase/ 2>/dev/null
+  ~/RootBase/ RootBase/ 2>/dev/null
 ```
 
 ---

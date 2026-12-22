@@ -88,7 +88,7 @@ Anchor is the free inference path. Puter exposes `puter.ai.chat()`, `puter.ai.tx
 | Field | Value |
 |---|---|
 | **Confidence** | ✅ Confirmed in memory |
-| **Canonical entry point** | `~/nathub.db` · `~/.nat/` · `/storage/emulated/0/RootBase/nathub.db` · `/storage/emulated/0/RootBase/natcommand_nathub/` · `/storage/emulated/0/RootBase/NatHub/` |
+| **Canonical entry point** | `~/nathub.db` · `~/.nat/` · `RootBase/nathub.db` · `RootBase/natcommand_nathub/` · `RootBase/NatHub/` |
 | **Current role** | Natural-language intent-driven version control for the entire RootBase ecosystem — replaces git day-to-day; mature enough to replace GitHub for this codebase |
 | **Main file(s)** | `nathub.db` (SQLite backing store) · `natcommand_nathub/` (intent→action command layer) · `NatHub/` root directory |
 | **Owns** | Change history for all RootBase artifacts including Endempts packages · Snap recovery (no branches, no PRs — intent-only) · The canonical "what changed and why" record across the multi-device fleet |
@@ -178,7 +178,7 @@ MRS. HIGGINS  ◄─────────────────────
 
 3. **Ship-or-Skip needs context before it's trustworthy.** Do not run it cold and trust the output. Feed it architecture docs first.
 
-4. **Multi-device awareness is mandatory.** RootBase spans A9 tablet (`/storage/emulated/0/RootBase/`), Motorola phone, Chromebook Crostini (`/home/bleaknarratives/`), and a Windows tower (not yet fully integrated). A file path that works on one device may not exist on another. Always confirm which device a session is running on.
+4. **Multi-device awareness is mandatory.** RootBase spans A9 tablet (`RootBase/`), Motorola phone, Chromebook Crostini (`~/`), and a Windows tower (not yet fully integrated). A file path that works on one device may not exist on another. Always confirm which device a session is running on.
 
 5. **Whorl encodes; it does not execute.** If you find yourself routing decisions or business logic through a `.whr` file, you are in the wrong layer.
 
